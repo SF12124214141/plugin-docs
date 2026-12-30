@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BoardCompare — Documentation for monday.com</title>
+    <style>
+      :root { --bg: #ffffff; --card: #f8fafc; --border: #e2e8f0; --text: #111827; --muted: #4b5563; --accent: #0073ea; }
+      @media (prefers-color-scheme: dark) {
+        :root { --bg: #111427; --card: #181c36; --border: #2a3052; --text: #f1f5f9; --muted: #94a3b8; --accent: #3b93ff; }
+      }
+      body { margin: 0; font-family: Figtree, Inter, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.68; }
+      main { max-width: 780px; margin: 0 auto; padding: 52px 24px 80px; }
+      nav { font-size: 13px; margin-bottom: 24px; }
+      h1 { font-size: 30px; margin: 0 0 10px; letter-spacing: -0.02em; }
+      h2 { font-size: 19px; margin: 34px 0 10px; }
+      p, li { color: var(--muted); font-size: 15px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0; }
+      .card { border: 1px solid var(--border); border-radius: 10px; padding: 16px; background: var(--card); }
+      .card h3 { margin: 0 0 6px; font-size: 15px; color: var(--text); }
+      .card p { margin: 0; font-size: 13.5px; }
+      code { background: var(--card); border: 1px solid var(--border); padding: 2px 6px; border-radius: 5px; font-size: 13px; color: var(--text); }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav><a href="./">&larr; All Products</a></nav>
+      <h1>BoardCompare for monday.com</h1>
+      <p>
+        Compare any two monday.com boards side-by-side to catch schema drift, cell-level value mismatches,
+        missing records, numeric variances, and duplicate keys — 100% client-side with zero external servers.
+      </p>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Schema &amp; Status Drift</h3>
+          <p>Detect missing columns, column type mismatches (<code>numbers</code> vs <code>text</code>), renamed status labels, and group drift across boards.</p>
+        </div>
+        <div class="card">
+          <h3>Cell-by-Cell Reconciliation</h3>
+          <p>Match records by Item Name or any key column (Deal ID, SKU, Email) with Exact, Smart Normalized, or Fuzzy matching plus automatic numeric deltas.</p>
+        </div>
+        <div class="card">
+          <h3>Duplicate Key Guard</h3>
+          <p>Flags duplicate key collisions inside either board before they distort financial or operational reconciliation totals.</p>
+        </div>
+        <div class="card">
+          <h3>Audit-Ready Exports</h3>
+          <p>Export complete discrepancy logs as Excel-ready UTF-8 CSV or structured Markdown summaries for Finance, RevOps, and PMO reviews.</p>
+        </div>
+      </div>
+
+      <h2>Quick Start</h2>
+      <ol>
+        <li>Install <strong>BoardCompare</strong> in your monday.com workspace and add the <strong>BoardCompare</strong> Board View to any board.</li>
+        <li>Your current board loads automatically as <strong>Board A (Source)</strong>.</li>
+        <li>Select any second accessible board as <strong>Board B (Target)</strong> and choose your matching key column.</li>
+        <li>Inspect <strong>Row Reconciliation</strong>, <strong>Schema &amp; Status Drift</strong>, and <strong>Duplicates &amp; Saved Pairs</strong>, or export a full CSV/Markdown report.</li>
+      </ol>
+
+      <h2>Security &amp; Permissions</h2>
+      <ul>
+        <li><code>boards:read</code> — Reads board schemas, groups, and items inside your browser session to compute comparisons.</li>
+        <li><code>boards:write</code> — Used strictly when you explicitly click <strong>Copy to B</strong> on a missing item.</li>
+        <li>Hosted natively on monday.com's managed CDN with zero third-party backend servers.</li>
+      </ul>
+
+      <footer>
+        <span>BoardCompare for monday.com</span>
+        <a href="./boardcompare-privacy.html">Privacy Policy</a>
+      </footer>
+    </main>
+  </body>
+</html>

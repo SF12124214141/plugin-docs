@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Mermaid Canvas for Framer</title>
+    <style>
+      body { margin: 0; background: #0b0d12; color: #e2e8f0; font-family: Inter, -apple-system, sans-serif; line-height: 1.72; }
+      @media (prefers-color-scheme: light) { body { background: #ffffff; color: #1e293b; } }
+      main { max-width: 720px; margin: 0 auto; padding: 52px 24px 80px; }
+      h1 { font-size: 28px; margin: 0 0 8px; }
+      h2 { font-size: 18px; margin-top: 28px; }
+      p, li { opacity: 0.85; font-size: 15px; }
+      a { color: #38bdf8; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="./mermaid-canvas.html">&larr; Mermaid Canvas Docs</a></p>
+      <h1>Privacy Policy — Mermaid Canvas</h1>
+      <p>Effective Date: December 31, 2026</p>
+      <h2>1. 100% Local Processing</h2>
+      <p>Mermaid Canvas parses Mermaid syntax, optimizes SVGs, and rasterizes PNGs entirely inside your local browser session within Framer. Diagram code and project Color Styles are never sent to external servers.</p>
+      <h2>2. Data Stored Inside Your Framer Project</h2>
+      <ul>
+        <li><strong>Layer Metadata:</strong> Diagram source and theme settings are saved on inserted canvas layers via Framer's native <code>setPluginData</code> API to enable round-trip re-editing.</li>
+        <li><strong>Recent History:</strong> Up to 12 recently inserted diagrams are stored in your Framer project's plugin data storage.</li>
+      </ul>
+      <h2>3. No Tracking</h2>
+      <p>Mermaid Canvas contains no advertising SDKs, analytics trackers, or external AI API calls.</p>
+    </main>
+  </body>
+</html>

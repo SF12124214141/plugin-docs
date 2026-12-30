@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mermaid Canvas — Framer Plugin Documentation</title>
+    <style>
+      :root { --bg: #0b0d12; --card: #141821; --border: #252c3b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; }
+      @media (prefers-color-scheme: light) {
+        :root { --bg: #ffffff; --card: #f8fafc; --border: #e2e8f0; --text: #0f172a; --muted: #475569; --accent: #0284c7; }
+      }
+      body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, -apple-system, sans-serif; line-height: 1.65; }
+      main { max-width: 760px; margin: 0 auto; padding: 52px 24px 80px; }
+      h1 { font-size: 30px; margin: 0 0 10px; }
+      h2 { font-size: 19px; margin: 34px 0 10px; }
+      p, li { color: var(--muted); font-size: 15px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0; }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+      .card h3 { margin: 0 0 6px; font-size: 15px; color: var(--text); }
+      .card p { margin: 0; font-size: 13.5px; }
+      a { color: var(--accent); text-decoration: none; }
+      footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="./">&larr; All Products</a></p>
+      <h1>Mermaid Canvas for Framer</h1>
+      <p>Turn Mermaid.js diagram syntax into crisp, brand-synced SVG and 3x Retina PNG diagrams directly inside the Framer Editor — 100% locally in your browser.</p>
+      <div class="grid">
+        <div class="card"><h3>Framer-Safe Vector SVGs</h3><p>Pure SVG text (zero foreignObject, zero CSS variables) optimized live to fit under Framer's 10 KB addSVG limit.</p></div>
+        <div class="card"><h3>Live Brand Color Sync</h3><p>Reads your Framer project's real Color Styles (Light &amp; Dark) and derives readable diagram themes in one click.</p></div>
+        <div class="card"><h3>3x Retina PNG &amp; Light+Dark Pair</h3><p>Large diagrams over 10 KB insert seamlessly as lossless 3x Retina PNGs or paired Light &amp; Dark assets.</p></div>
+        <div class="card"><h3>Round-Trip Re-Editing</h3><p>Select any diagram layer inserted by Mermaid Canvas to reload its Mermaid source and update it in place.</p></div>
+      </div>
+      <footer>
+        <span>Mermaid Canvas for Framer</span>
+        <a href="./mermaid-canvas-privacy.html">Privacy Policy</a>
+      </footer>
+    </main>
+  </body>
+</html>

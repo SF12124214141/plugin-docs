@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReleaseBrief — Framer Plugin Documentation</title>
+    <style>
+      :root { --bg: #0b0d12; --card: #141821; --border: #252c3b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; }
+      @media (prefers-color-scheme: light) {
+        :root { --bg: #ffffff; --card: #f8fafc; --border: #e2e8f0; --text: #0f172a; --muted: #475569; --accent: #0284c7; }
+      }
+      body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, -apple-system, sans-serif; line-height: 1.65; }
+      main { max-width: 760px; margin: 0 auto; padding: 52px 24px 80px; }
+      h1 { font-size: 30px; margin: 0 0 10px; }
+      p, li { color: var(--muted); font-size: 15px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0; }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+      .card h3 { margin: 0 0 6px; font-size: 15px; color: var(--text); }
+      .card p { margin: 0; font-size: 13.5px; }
+      a { color: var(--accent); text-decoration: none; }
+      footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="./">&larr; All Products</a></p>
+      <h1>ReleaseBrief for Framer</h1>
+      <p>Pre-publish page diff, semantic branch changelog, bulk Draft page guard, and client-ready release briefs built on Framer's Plugin API v5.2.</p>
+      <div class="grid">
+        <div class="card"><h3>Pre-Publish Page Diff</h3><p>Lists every Added, Updated, or Removed web page since your last publish with one-click navigation.</p></div>
+        <div class="card"><h3>Semantic Branch Diff</h3><p>Summarizes changed pages, CMS items, components, styles, code files, and site settings on any branch.</p></div>
+        <div class="card"><h3>Bulk Draft Guard</h3><p>Search all pages and toggle Live vs. Draft status in one click so half-finished pages never ship accidentally.</p></div>
+        <div class="card"><h3>Client Release Briefs</h3><p>Export formatted release notes in Markdown, Slack mrkdwn, or printable HTML for client sign-off.</p></div>
+      </div>
+      <footer>
+        <span>ReleaseBrief for Framer</span>
+        <a href="./releasebrief-privacy.html">Privacy Policy</a>
+      </footer>
+    </main>
+  </body>
+</html>

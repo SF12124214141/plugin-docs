@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documentation &amp; Privacy Hub — BoardCompare, Mermaid Canvas, ReleaseBrief</title>
+    <style>
+      :root { --bg: #0b0d12; --card: #141821; --border: #252c3b; --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; }
+      @media (prefers-color-scheme: light) {
+        :root { --bg: #ffffff; --card: #f8fafc; --border: #e2e8f0; --text: #0f172a; --muted: #475569; --accent: #0284c7; }
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--text); font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.65; }
+      main { max-width: 820px; margin: 0 auto; padding: 64px 24px 88px; }
+      h1 { font-size: 32px; letter-spacing: -0.02em; margin: 0 0 10px; }
+      p.lead { font-size: 16px; color: var(--muted); margin: 0 0 36px; }
+      .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+      .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 10px; }
+      .tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); }
+      .card h2 { margin: 0; font-size: 18px; }
+      .card p { margin: 0; font-size: 14px; color: var(--muted); flex: 1; }
+      .links { display: flex; gap: 14px; padding-top: 8px; border-top: 1px solid var(--border); font-size: 13.5px; font-weight: 600; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Product Documentation &amp; Privacy Hub</h1>
+      <p class="lead">
+        Official documentation, security notes, and privacy policies for our privacy-first, client-side plugins and apps. Zero external servers, zero tracking.
+      </p>
+
+      <div class="grid">
+        <article class="card">
+          <span class="tag">monday.com App</span>
+          <h2>BoardCompare</h2>
+          <p>Cross-board visual diff, cell-by-cell reconciliation, numeric variance tracking, and schema drift auditor hosted natively on monday.com CDN.</p>
+          <div class="links">
+            <a href="./boardcompare.html">Documentation</a>
+            <a href="./boardcompare-privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">Framer Plugin</span>
+          <h2>Mermaid Canvas</h2>
+          <p>Turn Mermaid.js syntax into crisp, brand-synced vector SVGs (&lt;10 KB Framer-safe) and 3x Retina PNGs directly inside Framer.</p>
+          <div class="links">
+            <a href="./mermaid-canvas.html">Documentation</a>
+            <a href="./mermaid-canvas-privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="tag">Framer Plugin</span>
+          <h2>ReleaseBrief</h2>
+          <p>Inspect unpublished web page diffs, audit branch changes, guard Draft pages, and export client-ready release briefs in Markdown, Slack, or HTML.</p>
+          <div class="links">
+            <a href="./releasebrief.html">Documentation</a>
+            <a href="./releasebrief-privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+      </div>
+
+      <footer>
+        All tools listed above execute 100% client-side inside their respective host platforms with zero external data transmission.
+      </footer>
+    </main>
+  </body>
+</html>

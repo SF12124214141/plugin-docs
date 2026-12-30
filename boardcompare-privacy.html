@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — BoardCompare for monday.com</title>
+    <style>
+      body { margin: 0; font-family: Figtree, Inter, -apple-system, sans-serif; background: #ffffff; color: #1f2937; line-height: 1.72; }
+      @media (prefers-color-scheme: dark) { body { background: #111427; color: #e2e8f0; } }
+      main { max-width: 720px; margin: 0 auto; padding: 52px 24px 80px; }
+      h1 { font-size: 28px; margin: 0 0 8px; }
+      h2 { font-size: 18px; margin-top: 28px; }
+      p, li { opacity: 0.85; font-size: 15px; }
+      a { color: #0073ea; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p><a href="./boardcompare.html">&larr; BoardCompare Docs</a></p>
+      <h1>Privacy Policy — BoardCompare</h1>
+      <p>Effective Date: December 31, 2026</p>
+
+      <h2>1. Zero External Data Transmission</h2>
+      <p>
+        BoardCompare is a 100% client-side monday.com application hosted natively on monday.com's
+        managed CDN infrastructure. All board schemas, item names, and column values are fetched
+        directly via the official monday.com GraphQL API inside your authenticated browser session
+        and are never sent to or stored on any external server.
+      </p>
+
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><code>boards:read</code> — Required to read board columns, groups, and items for side-by-side comparison.</li>
+        <li><code>boards:write</code> — Used strictly when a user explicitly initiates copying a missing item from Board A to Board B.</li>
+      </ul>
+
+      <h2>3. Local &amp; Instance Storage</h2>
+      <p>
+        Optional saved comparison presets (board IDs and matching key column names only — never item
+        contents or personal data) are stored exclusively inside monday.com's built-in
+        <code>monday.storage.instance</code> API.
+      </p>
+
+      <h2>4. Third-Party Sharing &amp; Analytics</h2>
+      <p>
+        BoardCompare contains no third-party advertising trackers, behavioral analytics SDKs, or
+        external AI model integrations. We do not collect, sell, or share customer data.
+      </p>
+
+      <h2>5. Support &amp; Inquiries</h2>
+      <p>
+        For support or privacy inquiries, please open a request via our official GitHub Issues page
+        or the support link listed on the monday.com Marketplace listing.
+      </p>
+    </main>
+  </body>
+</html>
